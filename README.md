@@ -3,7 +3,7 @@
 ## Southern New Hampshire University (SNHU)
 
 **Student:** Richard Hren  
-**Course:** CS 320 – Software Testing, Automation, and Quality Assurance   
+**Course:** CS 320 – Software Testing, Automation, and Quality Assurance
 
 ---
 
@@ -28,6 +28,7 @@ This repository documents my coursework, technical development, projects, and pr
 | [Module 5](./Module-5) | Appointment Service and Unit Testing |
 | [Module 6](./Module-6) | Project One – Unit Testing and Software Quality Assurance |
 | [Module 7](./Module-7) | Project Two – Summary and Reflections |
+| [Module 8](./Module-8) | Software Testing Automation and Portfolio Reflection |
 
 ---
 
@@ -52,6 +53,8 @@ The project includes:
 
 [View Project One – Module 6](./Module-6)
 
+[View Complete Project One Source Code](./Module-6/CS320_ProjectOne)
+
 ### Project Two – Summary and Reflections Report
 
 Developed a comprehensive report evaluating the effectiveness, technical accuracy, efficiency, and quality of the software testing strategies implemented throughout Project One.
@@ -69,6 +72,30 @@ Key areas of evaluation included:
 - Responsible technical debt management
 
 [View Project Two – Module 7](./Module-7)
+
+---
+
+## Module Eight – Required Portfolio Artifacts
+
+### Project One – Contact Service
+
+The following Java source code and automated JUnit test files demonstrate my ability to develop functional software and create unit tests to uncover errors and verify customer-defined requirements.
+
+- [Contact.java](./Module-6/CS320_ProjectOne/src/contact/Contact.java)
+- [ContactService.java](./Module-6/CS320_ProjectOne/src/contact/ContactService.java)
+- [ContactTest.java](./Module-6/CS320_ProjectOne/src/contact/ContactTest.java)
+- [ContactServiceTest.java](./Module-6/CS320_ProjectOne/src/contact/ContactServiceTest.java)
+
+### Additional Project One Components
+
+- [Task Service Source Code and Tests](./Module-6/CS320_ProjectOne/src/taskservice)
+- [Appointment Service Source Code and Tests](./Module-6/CS320_ProjectOne/src/appointment)
+
+### Project Two – Summary and Reflections Report
+
+The completed report demonstrates my ability to analyze software testing approaches, evaluate testing effectiveness, and apply appropriate testing strategies to meet software requirements.
+
+[View Project Two Summary and Reflections Report](./Module-7/CS%20320%20Project%20Two%20Summary%20and%20Reflections%20Report.docx)
 
 ---
 
@@ -131,33 +158,31 @@ The overall project coverage includes both production and test classes. These re
 - Technical documentation
 - Technical debt management
 - Software development life cycle (SDLC)
+- Software testing automation
+- Continuous integration and continuous deployment (CI/CD) concepts
+- Behavior-driven development (BDD) concepts
 
 ---
 
-## Professional Application
+## Module Eight – Final Portfolio Reflection
 
-As an Automation Engineer with experience in industrial maintenance, automation, and engineering dating back to 2006, I recognize the importance of thorough testing, system validation, and quality assurance.
+### How can I ensure that my code, program, or software is functional and secure?
 
-The principles developed throughout this course are directly applicable to industrial automation, manufacturing systems, programmable logic controllers, operational technology, and enterprise software applications.
+I can ensure that my software is functional and secure by incorporating testing, validation, and secure coding practices throughout the software development life cycle rather than waiting until development is complete. This includes reviewing software requirements, implementing input validation, handling exceptions appropriately, conducting code reviews, and developing automated tests that evaluate both expected and unexpected application behavior.
 
-Automated testing, requirements verification, and systematic defect identification contribute to improved system reliability, reduced downtime, operational safety, and continuous improvement.
+Throughout this course, I applied these principles while developing the Contact, Task, and Appointment Services. I created JUnit tests to verify valid inputs, reject invalid and null values, enforce unique identifiers, evaluate field length restrictions, and verify that service operations functioned according to customer-defined requirements. I also implemented defensive copying within the Appointment class to prevent unintended modification of stored appointment dates.
 
-My professional experience reinforces the importance of maintaining disciplined testing practices, evaluating potential risks, minimizing assumptions, and verifying system functionality before implementation.
+My completed Project One included 76 automated JUnit tests, all of which executed successfully with zero failures or errors. Using EclEmma and JaCoCo, I measured an overall instruction coverage of 91.0%, with all six production classes achieving 100% instruction coverage. Although these results demonstrate the effectiveness of my testing approach, I recognize that successful tests and high code coverage do not guarantee that software is completely free of defects or security vulnerabilities.
 
----
+In future development projects, I would continue using automated regression testing, static code analysis, dependency vulnerability assessments, manual code reviews, and continuous integration practices to identify potential issues early and verify that subsequent changes do not compromise existing functionality or security.
 
-## About the Author
+### How do I interpret user needs and incorporate them into a program?
 
-**Richard Hren**
+I interpret user needs by carefully reviewing customer requirements, identifying the expected functionality, and translating those requirements into specific, measurable, and testable software behaviors. Understanding what the customer expects is essential because software can function correctly from a technical perspective while still failing to satisfy its intended purpose.
 
-Automation Engineer | Computer Science Student
+For Project One, Grand Strand Systems provided specific requirements for the Contact, Task, and Appointment Services. These requirements established restrictions involving unique identifiers, maximum field lengths, required information, and acceptable appointment dates. For example, contact identifiers could not exceed ten characters, phone numbers were required to contain exactly ten digits, and appointment dates could not occur in the past.
 
-Professional interests include:
+I incorporated these requirements directly into the Java classes through validation logic, constructors, methods, and exception handling. I then developed corresponding JUnit tests to verify that the implemented functionality satisfied the requirements and appropriately rejected invalid inputs.
 
-- Industrial Automation
-- Software Engineering
-- Operational Technology
-- Cybersecurity
-- Industrial Control Systems
-- Software Testing and Quality Assurance
-- System Integration
+My professional experience in industrial automation has reinforced the importance of understanding user and operational requirements before developing a technical solution. Whether designing software or implementing an automated manufacturing system, I must understand the intended operation, identify constraints, evaluate potential failure conditions, and verify that the completed solution meets the needs of its users.
+
