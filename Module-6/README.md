@@ -33,28 +33,32 @@ Developed three Java-based back-end application services for a mobile applicatio
 
 Combined the Contact, Task, and Appointment Service milestones into a single project containing six production classes and six automated JUnit test classes.
 
+
 ## Project Components
+
+[View Complete Project One Source Code](./CS320_ProjectOne)
 
 ### Contact Service
 
-- Contact.java
-- ContactService.java
-- ContactTest.java
-- ContactServiceTest.java
+- [Contact.java](./CS320_ProjectOne/src/contact/Contact.java)
+- [ContactService.java](./CS320_ProjectOne/src/contact/ContactService.java)
+- [ContactTest.java](./CS320_ProjectOne/src/contact/ContactTest.java)
+- [ContactServiceTest.java](./CS320_ProjectOne/src/contact/ContactServiceTest.java)
 
 ### Task Service
 
-- Task.java
-- TaskService.java
-- TaskTest.java
-- TaskServiceTest.java
+- [Task.java](./CS320_ProjectOne/src/taskservice/Task.java)
+- [TaskService.java](./CS320_ProjectOne/src/taskservice/TaskService.java)
+- [TaskTest.java](./CS320_ProjectOne/src/taskservice/TaskTest.java)
+- [TaskServiceTest.java](./CS320_ProjectOne/src/taskservice/TaskServiceTest.java)
 
 ### Appointment Service
 
-- Appointment.java
-- AppointmentService.java
-- AppointmentTest.java
-- AppointmentServiceTest.java
+- [Appointment.java](./CS320_ProjectOne/src/appointment/Appointment.java)
+- [AppointmentService.java](./CS320_ProjectOne/src/appointment/AppointmentService.java)
+- [AppointmentTest.java](./CS320_ProjectOne/src/appointment/AppointmentTest.java)
+- [AppointmentServiceTest.java](./CS320_ProjectOne/src/appointment/AppointmentServiceTest.java)
+
 
 ## Final Testing Results
 
